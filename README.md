@@ -1,0 +1,2 @@
+# sotra-dataengineer-workshop
+projects
